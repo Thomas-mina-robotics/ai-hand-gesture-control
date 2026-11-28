@@ -85,7 +85,7 @@ class GestureRecognizer:
         if index and middle and not ring and not little:
             return "Two fingers"
         close = self.settings.pinch_open if self._gesture == "Pinch" else self.settings.pinch_close
-        if single_finger and pose.pinch_gap <= close:
+        if single_finger and pose.pinch_gap < close:
             return "Pinch"
         return "Pointing" if index and single_finger else "Neutral"
 
