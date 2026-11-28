@@ -37,6 +37,8 @@ python main.py
 
 Tracking loss stops gesture output. After a longer interruption, show an open palm to resume. The mouse targets the primary monitor. Windows provides both mouse and Pycaw volume control. Mouse control on macOS requires Accessibility permission, and on Linux it requires an X11 session supported by PyAutoGUI.
 
+On Debian or Ubuntu, install the system `libgles2` package if MediaPipe reports a missing `libGLESv2.so.2` shared library.
+
 ## Configuration and demo
 
 ```sh
