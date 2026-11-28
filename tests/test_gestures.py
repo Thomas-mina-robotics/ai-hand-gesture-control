@@ -124,3 +124,14 @@ def test_volume_controller_clamps_and_filters_small_changes():
     for level in (-2, 0.01, 0.25, 1.8):
         volume.set_level(level)
     assert calls == [0, 0.25, 1]
+
+
+def test_pinch_release_boundary_does_not_retrigger_click():
+    engine = armed()
+    engine.step(PINCH, 0.6)
+    assert engine.step(PINCH, 0.75).action == "click"
+    boundary = replace(PINCH, pinch_gap=engine.settings.pinch_open)
+    assert engine.step(boundary, 0.9).action is None
+    assert engine.step(boundary, 1.1).action is None
+    assert engine.step(PINCH, 1.2).action is None
+    assert engine.step(PINCH, 1.32).action == "click"
