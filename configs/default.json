@@ -1,0 +1,19 @@
+{
+  "camera": 0,
+  "camera_width": 640,
+  "camera_height": 480,
+  "detection_width": 640,
+  "presence_confidence": 0.55,
+  "pointer_margin": 0.12,
+  "pointer_alpha": 0.32,
+  "pinch_close": 0.28,
+  "pinch_open": 0.42,
+  "scroll_step": 0.036,
+  "pause_hold": 0.32,
+  "resume_hold": 0.42,
+  "mode_hold": 0.7,
+  "click_hold": 0.09,
+  "hand_lost_timeout": 0.8,
+  "volume_min_gap": 0.18,
+  "volume_max_gap": 1
+}
